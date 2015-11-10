@@ -1,1 +1,2 @@
 这是一个新闻客户端，数据都是从百度新闻那里直接抓取的，有json和html解析。上面的滑动Tab是通过自定义View自己画出来的,列表的图片都是通过异步软引用方式加载的，可以流畅的运行。另外新闻详情是使用webview加载部分html显示的，比直接解析html要好很多。
+http://a1.eoeandroid.com/attachment/forum/201411/01/212733zvaxhsb6hbxxhrbs.png
